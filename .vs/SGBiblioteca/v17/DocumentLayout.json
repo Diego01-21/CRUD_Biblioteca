@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|c:\\users\\user\\source\\repos\\sgbiblioteca\\sgbiblioteca\\forms\\frmlibroedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmlibroedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmprestamoslistados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmprestamoslistados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\models\\operacionesbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\models\\operacionesbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmusuarioedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmusuarioedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmprestamoslistados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmprestamoslistados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmprestamoedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmprestamoedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmautoreslistado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmautoreslistado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmautoreslistado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmautoreslistado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmautoredicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmautoredicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\models\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\models\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\data\\appdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\data\\appdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmusuarioslistado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmusuarioslistado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\forms\\frmusuarioslistado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\forms\\frmusuarioslistado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|C:\\Users\\User\\source\\repos\\SGBiblioteca\\sgbiblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D44BD52-C25E-4075-B638-2E8DEC3B2A72}|SGBiblioteca\\SGBiblioteca.csproj|solutionrelative:sgbiblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmLibroEdicion.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmLibroEdicion.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmLibroEdicion.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmLibroEdicion.cs",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmLibroEdicion.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:04:58.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPrestamosListados.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmPrestamosListados.Designer.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmPrestamosListados.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmPrestamosListados.Designer.cs",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmPrestamosListados.Designer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T00:07:09.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmUsuarioEdicion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmUsuarioEdicion.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmUsuarioEdicion.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmUsuarioEdicion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmUsuarioEdicion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:53:07.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OperacionesBiblioteca.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Models\\OperacionesBiblioteca.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Models\\OperacionesBiblioteca.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Models\\OperacionesBiblioteca.cs",
+              "RelativeToolTip": "SGBiblioteca\\Models\\OperacionesBiblioteca.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:17:15.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmPrestamosListados.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmPrestamosListados.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmPrestamosListados.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmPrestamosListados.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmPrestamosListados.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T00:00:01.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmPrestamoEdicion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmPrestamoEdicion.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmPrestamoEdicion.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmPrestamoEdicion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmPrestamoEdicion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T00:15:28.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmAutoresListado.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmAutoresListado.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmAutoresListado.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmAutoresListado.cs",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmAutoresListado.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAYwCIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:33:57.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmAutoresListado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmAutoresListado.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmAutoresListado.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmAutoresListado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmAutoresListado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:30:11.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmAutorEdicion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmAutorEdicion.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmAutorEdicion.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmAutorEdicion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmAutorEdicion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:37:07.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Autor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Models\\Autor.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Models\\Autor.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Models\\Autor.cs",
+              "RelativeToolTip": "SGBiblioteca\\Models\\Autor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T00:31:50.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Models\\Usuario.cs",
+              "RelativeToolTip": "SGBiblioteca\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T00:32:26.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Models\\Libro.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Models\\Libro.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Models\\Libro.cs",
+              "RelativeToolTip": "SGBiblioteca\\Models\\Libro.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T00:31:59.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDb.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Data\\AppDb.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Data\\AppDb.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Data\\AppDb.cs",
+              "RelativeToolTip": "SGBiblioteca\\Data\\AppDb.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T17:44:45.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmUsuariosListado.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmUsuariosListado.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmUsuariosListado.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmUsuariosListado.cs",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmUsuariosListado.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwDsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:45:48.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmUsuariosListado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmUsuariosListado.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Forms\\FrmUsuariosListado.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Forms\\FrmUsuariosListado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SGBiblioteca\\Forms\\FrmUsuariosListado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:45:23.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Program.cs",
+              "RelativeDocumentMoniker": "SGBiblioteca\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\SGBiblioteca\\SGBiblioteca\\Program.cs",
+              "RelativeToolTip": "SGBiblioteca\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T21:27:54.114Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
